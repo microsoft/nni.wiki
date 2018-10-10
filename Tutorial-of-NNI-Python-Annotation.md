@@ -6,19 +6,19 @@ If users use NNI system, they only need to:
 
  1. Annotation variable in code as:
 
-    '''@nni.variable(nni.choice(2,3,5,7),name=self.conv_size)'''
+    `'''@nni.variable(nni.choice(2,3,5,7),name=self.conv_size)'''`
 
  2. Annotation intermediate in code as:
 
-    '''@nni.report_intermediate_result(test_acc)'''
+    `'''@nni.report_intermediate_result(test_acc)'''`
 
  3. Annotation output in code as:
 
-    '''@nni.report_final_result(test_acc)'''
+    `'''@nni.report_final_result(test_acc)'''`
 
  4. Annotation `function_choice` in code as:
 
-    '''@nni.function_choice(max_pool(h_conv1, self.pool_size),avg_pool(h_conv1, self.pool_size),name=max_pool)'''
+    `'''@nni.function_choice(max_pool(h_conv1, self.pool_size),avg_pool(h_conv1, self.pool_size),name=max_pool)'''`
 
 In this way, they can easily realize automatic tuning on NNI. 
 

@@ -45,7 +45,7 @@ And open web ui to check if everything is OK
 
 **6. Redeploy**
 
-After you change some code, just use **step 4** to rebuild your code, then the change will take effect immediately
+After you change some code, just only take **step 3** to rebuild your code, then the change will take effect immediately
 
 ---
 At last, wish you have a wonderful day.

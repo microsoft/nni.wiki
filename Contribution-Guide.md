@@ -1,6 +1,6 @@
 For contributing source code to the project smoothly, every contributor should follow the below guidance.
 
-![](https://user-images.githubusercontent.com/22703054/45674960-bd2e9000-bb60-11e8-89e3-d824a438b656.png)
+![](images/branches.png)
 
 ### Branch
 
