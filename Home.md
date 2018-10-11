@@ -42,9 +42,9 @@ Try it out:
     nnictl create --config ~/nni/examples/trials/mnist/config.yml
 ```
 
-In the command output, find out the **Web UI url** and open it in your browser. You can analyze your experiment through WebUI, or browse trials' tensorboard. 
+In the command output, find out the **WebUI url** and open it in your browser. You can analyze your experiment through WebUI, or browse trials' tensorboard. 
 
-To learn more about how this example was constructed and how to analyze the experiment results in NNI Web UI, please refer to [[How to Write Trial Running on NNI]]
+To learn more about how this example was constructed and how to analyze the experiment results in NNI WebUI, please refer to [[How to Write Trial Running on NNI]]
 
 ## **Please refer to [[Get Started]] for more detailed information.**
 ## More tutorials
