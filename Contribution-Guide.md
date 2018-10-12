@@ -20,6 +20,23 @@ For each released version, keep the corresponding branch. Usually they won't be 
 
 For feature developing or bug fixing, should create specific branch by contributors themselves name as dev_`feature name` or dev_`issue id`, and complete and fully pass test before submit pull request.
 
+### Check errors with Pylint
+[Pylint](https://www.pylint.org/) is a python package designed to help you check errors or poor coding practices. We recommend using Pylint with the default settings of [Visual Studio Code](https://code.visualstudio.com/docs/python/linting). For those who would like to use Pylint from command line, we provide a configuration file in our repository: [nni/pylintrc](https://github.com/Microsoft/nni/blob/master/pylintrc)
+
+Currently our pylint settings follows [VS Code - Default Pylint rules](https://code.visualstudio.com/docs/python/linting#_default-pylint-rules), which:
+* Enable all Error (E) and Fatal (F) messages.
+* Disable all Convention (C) and Refactor (R) messages.
+* Disable all Warning (W) messages except the following:
+    * unreachable (W0101): Unreachable code
+    * duplicate-key (W0109): Duplicate key %r in dictionary
+    * unnecessary-semicolon (W0301): Unnecessary semicolon
+    * global-variable-not-assigned (W0602): Using global for %r but no assignment is done
+    * unused-variable (W0612): Unused variable %r
+    * binary-op-exception (W0711): Exception to catch is the result of a binary "%s" operation
+    * bad-format-string (W1302): Invalid format string
+    * anomalous-backslash-in-string (W1401): Anomalous backslash in string
+    * bad-open-mode (W1501): "%s" is not a valid mode for open
+
 ### Pull Request
 * Each Pull Request must be associated with an issue.
 * The target of every pull request should always be the master branch (release candidate) at first, and the release manager will determine and assign a specific target for the pull request. 
