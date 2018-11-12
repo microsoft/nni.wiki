@@ -11,7 +11,11 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
 - [ ] Support Mac
 - [ ] Support Windows 
 
-**Algorithms**
+**Algorithms (Tuner, Assessors and Trials)**
+- [x] Support hyperopt_tpe (TPE)
+- [x] Support hyperopt_annealing
+- [x] Support hyperopt_random
+- [x] Support evolution_tuner
 - [ ] Support automatic model selection
 - [ ] Support Ensemble solution 
 - [ ] Support ENAS
