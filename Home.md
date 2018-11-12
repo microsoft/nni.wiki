@@ -3,8 +3,11 @@ This is a living document containing NNI team's current priorities as well as re
 **NNI Roadmap**
 The following is a summary of the NNI team's backlog for the next 6 months. Some completed items are included to provide the context and progress of the work. If you have any questions or suggestions about this roadmap, you are highly encouraged to submit a github issue directly to nni project.
 
-**General**
+**OS and installation supports**
 - [x] Support Linux
+    - [x] Support pip install
+    - [x] Support source codes install
+    - [x] Support package install
 - [ ] Support Mac
 - [ ] Support Windows 
 
