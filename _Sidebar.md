@@ -1,9 +1,7 @@
 **NNI Wiki**
-* [[Home]]
-* [[NNI Roadmap and Release Notes]]
+* [[Roadmap]]
 
 **Project Management**
-* [[Roadmap]]
 * [[Iteration Plans]]
 * [[Development Process]]
 * [[Issue Tracking]]
