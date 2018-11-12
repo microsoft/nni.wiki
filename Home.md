@@ -11,7 +11,12 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
 - [ ] Support Mac
 - [ ] Support Windows 
 
-**Algorithms (Tuner, Assessors and Trials)**
+**General**
+- [x] Support Python API for user to define tuners and assessors
+- [x] Support Python API for user to wrap trial code as NNI deployable codes
+- [x] cmdline tool NNICTL for experiment management
+
+**Built-in Algorithms (Tuner and Assessors)**
 - [x] Support hyperopt_tpe (TPE)
 - [x] Support hyperopt_annealing
 - [x] Support hyperopt_random
