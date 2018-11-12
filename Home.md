@@ -16,6 +16,7 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
 - [x] Support hyperopt_annealing
 - [x] Support hyperopt_random
 - [x] Support evolution_tuner
+- [x] Support medianstop algorithm for early stop assessor 
 - [ ] Support automatic model selection
 - [ ] Support Ensemble solution 
 - [ ] Support ENAS
