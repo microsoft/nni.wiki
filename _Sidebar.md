@@ -2,14 +2,6 @@
 * [[Home]]
 * [[FAQ]]
 
-**Project Management**
-* [[Iteration Plans]]
-* [[Development Process]]
-* [[Issue Tracking]]
-* [[Release Process]]
-* [[Running the Endgame]]
-* [[Related Projects]]
-
 **Contributing**
 * [[How to Contribute]]
 * [[Submitting Bugs and Suggestions]]
