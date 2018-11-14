@@ -1,5 +1,6 @@
 **NNI Wiki**
 * [[Home]]
+* [[FAQ]]
 
 **Project Management**
 * [[Iteration Plans]]
