@@ -1,1 +1,1 @@
-Learn more: https://microsoft.github.io/nni/
+refer to NNI documentation site for more: https://microsoft.github.io/nni/
