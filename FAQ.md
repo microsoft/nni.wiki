@@ -6,6 +6,8 @@ NNICTL will use tmp folder as a temporary folder to copy files under codeDir whe
 When met errors like below, try clean up **tmp** folder first.
 > OSError: [Errno 28] No space left on device
 
+### Cannot get trials' metrics in OpenPAI mode
+In OpenPAI training mode, we start a rest server which listens on 51189 port in NNIManager to receive metrcis reported from trials running in OpenPAI cluster. If you didn't see any metrics from WebUI in OpenPAI mode, check your machine where NNIManager runs on to make sure 51189 port is turned on in the firewall rule. 
 
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
