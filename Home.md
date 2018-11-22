@@ -30,17 +30,12 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
    - [ ] Grid search
 	
 **Training Services**
+- [x] Support Local
+- [x] Support Remote Machine
+- [x] Support [OpenPAI](https://github.com/Microsoft/pai)
 - [ ] Support Kubernetes
 - [ ] Support other Cloud based training services (Azure Kubernetes Service, etc.)
 - [ ] Support more efficient trial job training by leveraging optimizations in system level
-	
-**WebUX**
-- [x] Web UX refactor v1
-- [ ] Web UX enhancement and new features
-   - [ ] Multiple experiments
-
-**Code Refactor**
-- [ ] DB refactor. Use Key-value DB to replace SQLite. 
 	
 **Examples and PR**
 - [ ] .ipynb samples
