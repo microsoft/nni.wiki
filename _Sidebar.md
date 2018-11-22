@@ -4,7 +4,6 @@
 
 **Contributing**
 * [[How to Contribute]]
-* [[Submitting Bugs and Suggestions]]
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Contribution Guide]]
