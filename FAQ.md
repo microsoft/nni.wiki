@@ -9,5 +9,9 @@ When met errors like below, try clean up **tmp** folder first.
 ### Cannot get trials' metrics in OpenPAI mode
 In OpenPAI training mode, we start a rest server which listens on 51189 port in NNIManager to receive metrcis reported from trials running in OpenPAI cluster. If you didn't see any metrics from WebUI in OpenPAI mode, check your machine where NNIManager runs on to make sure 51189 port is turned on in the firewall rule. 
 
+### 'Segmentation Fault (core dumped)' when installing from source code
+Please update or reinstall you current python's pip. 
+> make: *** [install-XXX] Segmentation fault (core dumped)
+
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
