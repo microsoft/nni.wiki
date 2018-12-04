@@ -13,5 +13,8 @@ In OpenPAI training mode, we start a rest server which listens on 51189 port in 
 Please update or reinstall you current python's pip. 
 > make: *** [install-XXX] Segmentation fault (core dumped)
 
+### Job management error: getIPV4Address() failed because os.networkInterfaces().eth0 is undefined.
+Your machine don't have eth0 device, please set nniManagerIp in your config file manually. [refer](https://github.com/Microsoft/nni/blob/master/docs/ExperimentConfig.md)
+
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
