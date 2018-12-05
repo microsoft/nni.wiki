@@ -16,5 +16,8 @@ Please update or reinstall you current python's pip.
 ### Job management error: getIPV4Address() failed because os.networkInterfaces().eth0 is undefined.
 Your machine don't have eth0 device, please set nniManagerIp in your config file manually. [refer](https://github.com/Microsoft/nni/blob/master/docs/ExperimentConfig.md)
 
+### Exceed the MaxDuration but didn't stop
+When the duration of experiment reaches the maximum duration, nni_manager will not create new trials, but the existing trials will continue unless user manually stop the experiment. 
+
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
