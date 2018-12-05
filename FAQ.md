@@ -20,7 +20,7 @@ Your machine don't have eth0 device, please set nniManagerIp in your config file
 When the duration of experiment reaches the maximum duration, nni_manager will not create new trials, but the existing trials will continue unless user manually stop the experiment. 
 
 ### Could not stop an experiment using `nnictl stop`
-If you upgrade your nni from v0.3 to v0.4 when there is an experiment running, this kind of issue may happen because we upgraded the nnictl's config file. You could use `ps -ef | grep node` to find the pid of your experiment, and use `kill -9 {pid}` to kill it manually.
+If you upgrade your nni or you delete some config files of nni when there is an experiment running, this kind of issue may happen because the loss of config file. You could use `ps -ef | grep node` to find the pid of your experiment, and use `kill -9 {pid}` to kill it manually.
 
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
