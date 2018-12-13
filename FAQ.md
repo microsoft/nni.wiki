@@ -22,8 +22,8 @@ When the duration of experiment reaches the maximum duration, nni_manager will n
 ### Could not stop an experiment using `nnictl stop`
 If you upgrade your nni or you delete some config files of nni when there is an experiment running, this kind of issue may happen because the loss of config file. You could use `ps -ef | grep node` to find the pid of your experiment, and use `kill -9 {pid}` to kill it manually.
 
-### Could not get `default metric` in webUI from virtual machines
-Virtual machines do not have IP address even if they can ping external address, but external address cannot get through virtual machines. You could use remote machine or local machine(such as Mac or Ubuntu sub system on Windows) to solve this problem.
+### Could not get `default metric` in webUI of virtual machines
+Check if the host of virtual machine is accessible from external machine, and make sure your port is not forbidden by your firewall. 
 
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
