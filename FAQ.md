@@ -13,7 +13,7 @@ In OpenPAI training mode, we start a rest server which listens on 51189 port in 
 > make: *** [install-XXX] Segmentation fault (core dumped)
 There are two options:
 
-* Update or reinstall you current python's pip.
+* Update or reinstall you current python's pip like `python3 -m pip install -U pip`
 * Install nni with --no-cache-dir flah like `python3 -m pip install nni --no-cache-dir`
 
 ### Job management error: getIPV4Address() failed because os.networkInterfaces().eth0 is undefined.
