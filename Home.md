@@ -25,15 +25,15 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
 - [ ] Support automatic model selection
 - [ ] Support Ensemble solution 
 - [ ] Support ENAS
-- [ ] New Tuners Supports
-   - [ ] Hyperband
-   - [ ] Grid search
+- [x] New Tuners Supports
+   - [x] Hyperband
+   - [x] Grid search
 	
 **Training Services**
 - [x] Support Local
 - [x] Support Remote Machine
 - [x] Support [OpenPAI](https://github.com/Microsoft/pai)
-- [ ] Support Kubernetes
+- [x] Support Kubernetes
 - [ ] Support other Cloud based training services (Azure Kubernetes Service, etc.)
 - [ ] Support more efficient trial job training by leveraging optimizations in system level
 	
