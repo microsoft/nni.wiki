@@ -8,7 +8,7 @@ The following is a summary of the NNI team's backlog for the next 6 months. Some
     - [x] Support pip install
     - [x] Support source codes install
     - [x] Support package install
-- [ ] Support Mac
+- [x] Support Mac
 - [ ] Support Windows 
 
 **General**
