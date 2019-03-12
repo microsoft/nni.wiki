@@ -1,6 +1,6 @@
-**NNI Wiki**
-* [[Home]]
-* [[FAQ]]
+**Project Management**
+* [[Roadmap]]
+* [[Iteration Plans]]
 
 **Contributing**
 * [[How to Contribute]]
