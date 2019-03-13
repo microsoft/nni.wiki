@@ -9,18 +9,18 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 -------------
 ### Tuners and Assessors
-* [ ] Tuner and assessor compete for the same message queue, assessor may starve tuner. #841 @chicm-ms 
-* [ ] Enable ealy stopped trials data for tuners. #843 @chicm-ms 
-* [ ] New Tuner: BOHB. #844 @PurityFan 
+* [ ] Tuner and assessor compete for the same message queue, assessor may starve tuner. [#841](https://github.com/Microsoft/nni/issues/841)
+* [ ] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
+* [ ] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
 
 ### Training Service
-* [ ] Work out a plan for HDFS quota handling and authentication in NNI. #836 @yds05 
-* [ ] Show PAI job link in NNI trial section. #837 @yds05 
-* [ ] Doc for "how to implement your own training service"#838 @yds05 
+* [ ] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
+* [ ] Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
+* [ ] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
 
 ### Web Portal
-* [ ] add intermediate result graph #839 @lvybriage 
-* [ ] optimize hyper-parameter graph #840 @lvybriage 
-* [ ] support intermediate result is dict #824 @lvybriage 
+* [ ] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
+* [ ] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
+* [ ] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
 
 _To be updated_
