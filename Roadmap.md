@@ -12,6 +12,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [ ] Tuner and assessor compete for the same message queue, assessor may starve tuner. [#841](https://github.com/Microsoft/nni/issues/841)
 * [ ] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
 * [ ] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
+* _investigations_: Assessor knows trials’ status (successful/failed), does tuner also have this requirement?
 
 ### Training Service
 * [ ] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
