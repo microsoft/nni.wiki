@@ -8,6 +8,7 @@ Iteration plans can be found --> [Iteration Plans](https://github.com/Microsoft/
 As always, we will listen to your feedback and adapt our plans if needed.
 
 -------------
+## New Features and Improvements
 ### Tuners and Assessors
 * [ ] Tuner and assessor compete for the same message queue, assessor may starve tuner. [#841](https://github.com/Microsoft/nni/issues/841)
 * [ ] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
@@ -28,4 +29,6 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 * _investigations_: Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 
-_To be updated_
+-------------
+## Long term Architecture Investigation
+* _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
