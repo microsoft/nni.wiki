@@ -13,6 +13,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [ ] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
 * [ ] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
 * _investigations_: Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
+* _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 
 ### Training Service
 * [ ] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
