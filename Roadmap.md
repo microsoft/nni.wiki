@@ -32,3 +32,5 @@ As always, we will listen to your feedback and adapt our plans if needed.
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
+* _investigations_: Auto feature extraction @xuehui
+* _investigations_: Checkpoint support to resume from any previous experiment
