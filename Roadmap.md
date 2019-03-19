@@ -19,10 +19,13 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * Provide easy-to-use interface for neural architecture search [#869](https://github.com/Microsoft/nni/issues/869)
 * New Tuner: Design a general and efficient tuner for NAS [#870](https://github.com/Microsoft/nni/issues/870)
 
-### Trials, Metrics, and Experiements
+### Trials, Metrics, Experiements and Examples
 * retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
 * Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
 * _investigations_: Ability to compare experiements #881
+* support search space recommendation #84 #878
+* Examples: Add RL example on NNI, and think about optimization opportunities #872
+
 
 ### Training Service
 * [ ] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
@@ -47,6 +50,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
 * _investigations_: Auto feature extraction #877
 * _investigations_: Checkpoint support to resume from any previous experiment
+* Support automatic model compression on NNI #876
 
 -------------
 ## Engineering efforts like CICD
