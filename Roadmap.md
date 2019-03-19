@@ -20,20 +20,22 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ### Trials, Metrics, and Experiements
 * retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
+* Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
 
 ### Training Service
 * [ ] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
 * Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
 * Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
+* Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 * _investigations_: NNI CTRL support HDFS trial query from PAI 
 
 ### Web Portal
 * [ ] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
 * [ ] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
 * [ ] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
-* _investigations_: 
 
 ### Onboarding and Upgrading Experience
+* Support NNI on Windows [#875](https://github.com/Microsoft/nni/issues/875)
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 * _investigations_: Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 
@@ -42,3 +44,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
 * _investigations_: Auto feature extraction @xuehui
 * _investigations_: Checkpoint support to resume from any previous experiment
+
+-------------
+## Engineering efforts like CICD
+* Pass pylint and tslint [#882](https://github.com/Microsoft/nni/issues/882) 
