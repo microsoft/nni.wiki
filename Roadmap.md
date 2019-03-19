@@ -32,8 +32,8 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
 * Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
 * Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
-* _investigations_: NNI CTRL support HDFS trial query from PAI 
-* _investigations_: PAI Integration: fault tolerance for trial failure (when trials having dependency) #883
+* _investigations_: NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
+* _investigations_: PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
 
 ### Web Portal
 * [ ] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
