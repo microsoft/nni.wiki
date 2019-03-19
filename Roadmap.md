@@ -15,6 +15,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [ ] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
 * _investigations_: Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
 
+### Trials, Metrics, and Experiements
+* retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
+
 ### Training Service
 * [ ] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
 * Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
