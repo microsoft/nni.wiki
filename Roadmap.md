@@ -1,4 +1,4 @@
-# [Draft] NNI Roadmap 2019
+# NNI Roadmap 2019
 We typically look out 6 to 12 months and establish topics we want to work on. As we go we learn and our assessment of some of the topics listed changes. Thus, we may add or drop topics as we go.
 
 Items with checkbox [] are work items in progress or finished. Items in bullets * are still in backlog need triage. 
