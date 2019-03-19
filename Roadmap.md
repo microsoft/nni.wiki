@@ -48,9 +48,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
-* _investigations_: Auto feature extraction #877
-* _investigations_: Checkpoint support to resume from any previous experiment
-* Support automatic model compression on NNI #876
+* _investigations_: Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
+* _investigations_: Checkpoint support to resume from any previous experiment [#859](https://github.com/Microsoft/nni/issues/859)
+* Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)
 
 -------------
 ## Engineering efforts like CICD
