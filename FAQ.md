@@ -28,5 +28,8 @@ If you upgrade your nni or you delete some config files of nni when there is an 
 ### Could not get `default metric` in webUI of virtual machines
 Config the network mode to bridge mode or other mode that could make virtual machine's host accessible from external machine, and make sure the port of virtual machine is not forbidden by firewall. 
 
+### Could not run SMAC tuner
+If you get an exception of `VauleError: numpy.ufunc size changed, many indicate binary incompatibility. Expected 216 from C header, got 192 from PyObject`, please upgrade your numpy version to 1.16.5.
+
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
