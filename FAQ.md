@@ -31,7 +31,7 @@ Config the network mode to bridge mode or other mode that could make virtual mac
 ### Could not run SMAC tuner
 If you get an exception of `VauleError: numpy.ufunc size changed, many indicate binary incompatibility. Expected 216 from C header, got 192 from PyObject`, please upgrade your numpy version to 1.16.5.
 
-### version check
+### Version Check
 NNI support version check feature in since version 0.6. It is a policy to insure the version of NNIManager is consistent with trialKeeper, and avoid errors caused by version incompatibility.  
 Check policy:  
 1. NNIManager before v0.6 could run any version of trialKeeper, trialKeeper support backward compatibility.
