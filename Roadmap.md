@@ -22,7 +22,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ### Trials, Metrics, Experiements and Examples
 * retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
-* Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
+* [X] Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
 * _investigations_: Ability to compare experiements [#881](https://github.com/Microsoft/nni/issues/881)
 * support search space recommendation [#84](https://github.com/Microsoft/nni/issues/84) [#878](https://github.com/Microsoft/nni/issues/878)
 * Examples: Add RL example on NNI, and think about optimization opportunities [#872](https://github.com/Microsoft/nni/issues/872)
