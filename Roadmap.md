@@ -15,8 +15,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Tuner and assessor compete for the same message queue, assessor may starve tuner. [#841](https://github.com/Microsoft/nni/issues/841)
 * [X] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
 * [X] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
-* _investigations_: Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
-* Provide easy-to-use interface for neural architecture search [#869](https://github.com/Microsoft/nni/issues/869)
+* [X] Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
+* [ ] Provide easy-to-use interface for neural architecture search [#869](https://github.com/Microsoft/nni/issues/869)
+* [ ] Paralize TPE
 * New Tuner: Design a general and efficient tuner for NAS [#870](https://github.com/Microsoft/nni/issues/870)
 
 ### Trials, Metrics, Experiements and Examples
