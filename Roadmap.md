@@ -37,9 +37,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * _investigations_: PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
 
 ### Web Portal
-* [ ] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
-* [ ] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
-* [ ] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
+* [X] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
+* [X] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
+* [X] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
 
 ### Onboarding and Upgrading Experience
 * Support NNI on Windows [#875](https://github.com/Microsoft/nni/issues/875)
