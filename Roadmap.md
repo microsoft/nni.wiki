@@ -42,7 +42,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
 
 ### Onboarding and Upgrading Experience
-* Support NNI on Windows [#875](https://github.com/Microsoft/nni/issues/875)
+* [X] Support NNI local mode on Windows [#875](https://github.com/Microsoft/nni/issues/875)
+* [ ] Support NNI remote mode on Windows 
+* [ ] Support NNI PAI mode on Windows 
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 * _investigations_: Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 
