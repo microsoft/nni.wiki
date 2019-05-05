@@ -30,7 +30,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ### Training Service
 * [ ] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
-* Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
+* [ ] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
 * Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
 * Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 * _investigations_: NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
