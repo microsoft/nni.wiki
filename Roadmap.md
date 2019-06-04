@@ -56,4 +56,4 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 -------------
 ## Engineering efforts like CICD
-* Pass pylint and tslint [#882](https://github.com/Microsoft/nni/issues/882) 
+* [ ] _(in progress) Pass pylint and tslint [#882](https://github.com/Microsoft/nni/issues/882)_ 
