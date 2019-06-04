@@ -43,16 +43,15 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ### Onboarding and Upgrading Experience
 * [X] Support NNI local mode on Windows [#875](https://github.com/Microsoft/nni/issues/875)
-* [ ] Support NNI remote mode on Windows 
-* [ ] Support NNI PAI mode on Windows 
+* [X] Support NNI remote mode on Windows [#1053](https://github.com/Microsoft/nni/issues/1053) 
+* [X] Support NNI PAI mode on Windows [#1051](https://github.com/Microsoft/nni/issues/1051) 
+* [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
-* _investigations_: Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
 * _investigations_: Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
-* _investigations_: Checkpoint support to resume from any previous experiment [#859](https://github.com/Microsoft/nni/issues/859)
 * Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)
 
 -------------
