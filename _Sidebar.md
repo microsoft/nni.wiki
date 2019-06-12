@@ -11,4 +11,4 @@
 * [[Contributor License Agreement]]
 
 **Documentation**
-[NNI Doc](https://nni.readthedocs.io/en/latest/)
+* [NNI Doc](https://nni.readthedocs.io/en/latest/)
