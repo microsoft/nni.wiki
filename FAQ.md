@@ -39,7 +39,7 @@ Check policy:
 3. Note that the version check feature only check first two digits of version.For example, NNIManager v0.6.1 could use trialKeeper v0.6 or trialKeeper v0.6.2, but could not use trialKeeper v0.5.1 or trialKeeper v0.7.  
 
 ### validate file name error:
-In remote, PAI, kubeflow and frameworkcontroller mode, NNI will upload files to remote machine or HDFS or other third party storage,  to ensure the stability of code, NNI will check the number of files and file names in codeDir. File names in codeDir can only be alphabet, number and `._-`, file number should be smaller than 1000.
+In remote, PAI, kubeflow and frameworkcontroller mode, NNI will upload files to remote machine, HDFS or other third party storage,  to ensure the stability of uploading, NNI will check the number of files and file names in codeDir. File names in codeDir can only be alphabet, number and `._-`, file number should be smaller than 1000.
 
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
