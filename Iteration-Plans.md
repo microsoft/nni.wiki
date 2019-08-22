@@ -1,6 +1,6 @@
 ## July 2019 
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1274)
-* [Endgame](to be created)
+* [Endgame](https://github.com/microsoft/nni/issues/1410)
 
 ## June 2019 
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1142)
