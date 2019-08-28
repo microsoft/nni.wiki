@@ -12,34 +12,35 @@ As always, we will listen to your feedback and adapt our plans if needed.
 -------------
 ## New Features and Improvements
 ### Tuners and Assessors
-* [X] Tuner and assessor compete for the same message queue, assessor may starve tuner. [#841](https://github.com/Microsoft/nni/issues/841)
 * [X] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
 * [X] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
-* [X] Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
 * [X] Provide easy-to-use interface for neural architecture search [#869](https://github.com/Microsoft/nni/issues/869)
 * [X] New Tuner: Design a general and efficient tuner for NAS [#870](https://github.com/Microsoft/nni/issues/870)
 * [X] Paralize TPE [#1052](https://github.com/Microsoft/nni/issues/1052)
 
+
 ### Trials, Metrics, Experiements and Examples
+* [X] Ability to compare experiments [#881](https://github.com/Microsoft/nni/issues/881)
 * [X] Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
-* [X] Ability to compare experiements [#881](https://github.com/Microsoft/nni/issues/881)
-* retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
-* support search space recommendation [#84](https://github.com/Microsoft/nni/issues/84) [#878](https://github.com/Microsoft/nni/issues/878)
-* Examples: Add RL example on NNI, and think about optimization opportunities [#872](https://github.com/Microsoft/nni/issues/872)
+* [X] Retrieve the values of the metrics in a programmatic way [#868](https://github.com/Microsoft/nni/issues/868)
+* [ ] Support search space recommendation [#84](https://github.com/Microsoft/nni/issues/84) [#878](https://github.com/Microsoft/nni/issues/878)
+* [ ] Examples: Add RL example on NNI, and think about optimization opportunities [#872](https://github.com/Microsoft/nni/issues/872)
 
 
 ### Training Service
-* [X] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
 * [X] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
 * Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 * Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
 * NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
 * PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
+* [ ] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
+* [ ] Speed up HPO with intermediate result [#1229](https://github.com/Microsoft/nni/issues/1229)
 
 ### Web Portal
 * [X] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
 * [X] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
 * [X] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
+* [ ] _(In Progress)Support resubmit the same trial again [#1268](https://github.com/Microsoft/nni/issues/1268) 
 
 ### Onboarding and Upgrading Experience
 * [X] Support NNI local mode on Windows [#875](https://github.com/Microsoft/nni/issues/875)
@@ -47,12 +48,16 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Support NNI PAI mode on Windows [#1051](https://github.com/Microsoft/nni/issues/1051) 
 * [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
+* [ ] _(In Progress)Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)_
+
+### Docs,Blogs,Samples,Articles ###
+* [X] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
+* [ ] Latest paper for NAS (AutoML blog/analysis). [#1160](https://github.com/Microsoft/nni/issues/1160) 
 
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
-* _investigations_: Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
-* Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)
+* [X] Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
 
 -------------
 ## Engineering efforts like CICD
