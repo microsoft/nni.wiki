@@ -18,7 +18,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Assessor knows trials’ status (successful/failed), does tuner also have this requirement? [#857](https://github.com/Microsoft/nni/issues/857)
 * [X] Provide easy-to-use interface for neural architecture search [#869](https://github.com/Microsoft/nni/issues/869)
 * [X] New Tuner: Design a general and efficient tuner for NAS [#870](https://github.com/Microsoft/nni/issues/870)
-* [X] Paralize TPE [#1052](https://github.com/Microsoft/nni/issues/1052)_
+* [X] Paralize TPE [#1052](https://github.com/Microsoft/nni/issues/1052)
 
 ### Trials, Metrics, Experiements and Examples
 * [X] Ability to generate analysis results report after the experiement execution [#880](https://github.com/Microsoft/nni/issues/880)
