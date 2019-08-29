@@ -40,7 +40,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
 * [X] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
 * [X] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
-* [ ] _(In Progress)Support resubmit the same trial again [#1268](https://github.com/Microsoft/nni/issues/1268) 
+* [ ] _(In Progress)Support resubmit the same trial again [#1268](https://github.com/Microsoft/nni/issues/1268)_ 
 
 ### Onboarding and Upgrading Experience
 * [X] Support NNI local mode on Windows [#875](https://github.com/Microsoft/nni/issues/875)
