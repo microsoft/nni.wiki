@@ -49,7 +49,6 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Support NNI remote mode on Windows [#1053](https://github.com/Microsoft/nni/issues/1053) 
 * [X] Support NNI PAI mode on Windows [#1051](https://github.com/Microsoft/nni/issues/1051) 
 * [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
-* _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 * [ ] _(In Progress)Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)_
 
 ### Docs,Blogs,Samples,Articles ###
