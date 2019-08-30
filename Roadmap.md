@@ -28,7 +28,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 
 -------------
-## Features to be released in NNI 1.0
+# Features released in NNI 1.0
 ### Tuners and Assessors
 * [X] Enable ealy stopped trials data for tuners. [#843](https://github.com/Microsoft/nni/issues/843)
 * [X] New Tuner: BOHB. [#844](https://github.com/Microsoft/nni/issues/844)
