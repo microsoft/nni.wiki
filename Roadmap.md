@@ -15,7 +15,8 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [ ] Examples: Add RL example on NNI, and think about optimization opportunities [#872](https://github.com/Microsoft/nni/issues/872)
 * [ ] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 * [ ] Speed up HPO with intermediate result [#1229](https://github.com/Microsoft/nni/issues/1229)
-
+* [ ] _(In Progress)_ Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)
+* [ ] Latest paper for NAS (AutoML blog/analysis). [#1160](https://github.com/Microsoft/nni/issues/1160) 
 
 -------------
 ## Features to be released in NNI 1.0
@@ -49,17 +50,12 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Support NNI remote mode on Windows [#1053](https://github.com/Microsoft/nni/issues/1053) 
 * [X] Support NNI PAI mode on Windows [#1051](https://github.com/Microsoft/nni/issues/1051) 
 * [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
-* [ ] _(In Progress)Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)_
 
 ### Docs,Blogs,Samples,Articles ###
 * [X] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
-* [ ] Latest paper for NAS (AutoML blog/analysis). [#1160](https://github.com/Microsoft/nni/issues/1160) 
 
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
 * [X] Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
 
--------------
-## Engineering efforts like CICD
-* [ ] _(in progress) Pass pylint and tslint [#882](https://github.com/Microsoft/nni/issues/882)_ 
