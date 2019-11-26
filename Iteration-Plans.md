@@ -1,8 +1,8 @@
 ## Nov 2019
-* [Iteration Plan](https://github.com/microsoft/nni/issues/1549)
+* [Iteration/Endgame Plan](https://github.com/microsoft/nni/issues/1549)
 
 ## Sept 2019
-* [Iteration Plan/Endgame](https://github.com/microsoft/nni/issues/1390)
+* [Iteration/Endgame Plan](https://github.com/microsoft/nni/issues/1390)
 
 ## July/Aug 2019 
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1274)
