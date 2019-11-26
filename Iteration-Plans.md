@@ -2,8 +2,7 @@
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1549)
 
 ## Sept 2019
-* [Iteration Plan](https://github.com/microsoft/nni/issues/1390)
-* [Endgame]merged with iteration plan as above
+* [Iteration Plan/Endgame](https://github.com/microsoft/nni/issues/1390)
 
 ## July/Aug 2019 
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1274)
