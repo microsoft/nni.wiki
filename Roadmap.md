@@ -23,7 +23,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Examples: Add RL example on NNI, and think about optimization opportunities [#872](https://github.com/Microsoft/nni/issues/872)
 
 ## Others
-* [ ] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
+* [X] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 
 
 
