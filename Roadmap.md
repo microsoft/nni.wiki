@@ -11,6 +11,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 -------------
 # New things on the way
+## Framework General Capability
+* [ ] TensorFlow 2.0 Support
+
 ## Tuner optimization
 * [ ] Speed up HPO with intermediate result [#1229](https://github.com/Microsoft/nni/issues/1229) 
 
