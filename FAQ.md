@@ -41,5 +41,8 @@ Check policy:
 ### validate file name error:
 In remote, PAI, kubeflow and frameworkcontroller mode, NNI will upload files to remote machine, HDFS or other third party storage,  to ensure the stability of uploading, NNI will check the number of files and file names in codeDir. File names in codeDir can only be alphabet, number and `._-`, file number should be smaller than 1000.
 
+### more FAQ issues can be found:
+https://github.com/microsoft/nni/labels/FAQ
+
 ### Help us improve
 Please inquiry the problem in https://github.com/Microsoft/nni/issues to see whether there are other people already reported the problem, create a new one if there are no existing issues been created.
