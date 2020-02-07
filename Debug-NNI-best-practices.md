@@ -1,5 +1,3 @@
-## Best practice for debug NNI source code
-
 For debugging NNI source code, your development environment should be under Ubuntu 16.04 (or above) system with python 3 and pip 3 installed, then follow the below steps.
 
 **1. Clone the source code**
