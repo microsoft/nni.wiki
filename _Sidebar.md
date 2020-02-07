@@ -3,8 +3,8 @@
 * [[Iteration Plans]]
 
 **Contributing**
-* [[Best practice for debug NNI source code]]
 * [[Contribution Guide]]
+* [[Debug NNI best practices]]
 
 **Documentation**
 * [NNI Doc](https://nni.readthedocs.io/en/latest/)
