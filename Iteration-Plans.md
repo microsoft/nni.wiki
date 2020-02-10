@@ -1,5 +1,6 @@
 ## Iteration Plan for Jan-Feb 2020 #1900
 * [Iteration Plan](https://github.com/microsoft/nni/issues/1900)
+* [Endgame](https://github.com/microsoft/nni/issues/2025)
 
 ## Nov 2019
 * [Iteration/Endgame Plan](https://github.com/microsoft/nni/issues/1549)
