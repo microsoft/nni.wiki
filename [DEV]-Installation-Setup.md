@@ -1,4 +1,4 @@
-This page documents how installation works in detail. The doc is for developers.
+This page documents how installation works in detail. The doc is for developers and contributors.
 
 ## Overview
 
@@ -10,10 +10,10 @@ From installation script developers' perspective, as of v1.5 NNI supports 5 inst
  + For developers, install source code as soft link on Linux (`dev-*` routines of `Makefile`)
 
 Each method needs to install 5 modules and their dependencies:
- + Python SDK
+ + Python SDK (main SDK and `pycli`)
  + NNI Manager
- + NNI Web UI
- + NNI NAS UI
+ + Web UI
+ + NAS UI
  + Tools (nnictl, GPU metrics collector, trial keeper, and HPO annotation preprocessors)
 
 When appropriate, installation scripts should also add NNI commands to PATH, and set up auto-completion.
