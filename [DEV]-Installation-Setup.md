@@ -1,9 +1,9 @@
-This page documents how installation works in detail.
+This page documents how installation works in detail. The doc is for developers.
 
 ## Overview
 
 From installation script developers' perspective, as of v1.5 NNI supports 5 installation methods:
- + Pip installation (`deployment/pypi/`)
+ + Pip install (`deployment/pypi/`)
  + Docker image (`deployment/docker/Dockerfile`)
  + On Linux and macOS, install from source code (`Makefile` and `install.sh`)
  + On Windows, install from source code (`install.ps1` and `uninstall.ps1`)
