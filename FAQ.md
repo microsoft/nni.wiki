@@ -41,6 +41,11 @@ Check policy:
 ### validate file name error:
 In remote, PAI, kubeflow and frameworkcontroller mode, NNI will upload files to remote machine, HDFS or other third party storage,  to ensure the stability of uploading, NNI will check the number of files and file names in codeDir. File names in codeDir can only be alphabet, number and `._-`, file number should be smaller than 1000.
 
+### No metric data when running in non-local mode
+In NNI's experiment of non-local platform, NNI will start two restful server. One restful server is used to serve WebUI and NNICTL, the port of this restful server is configured in nnictl command using `nnictl --port`, and the default value is 8080. Another restful server is used to accept metrics data from remote machines, and show the metrics data in WebUI, the port of this restful server is `{port}+1`, this `{port}` is the `nnictl --port` just mentioned, and does not support user-defined. To debug this issue, there are two ways for fixing:
+1. Check if your nniManagerIp is correct.
+2. Check if your `{port}+1` is accessible, and not blocked by firewall. If you are using AzureVM, rember to open "Inbound port rules" for your port.
+
 ### more FAQ issues can be found:
 https://github.com/microsoft/nni/labels/FAQ
 
