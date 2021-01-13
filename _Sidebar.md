@@ -3,6 +3,7 @@
 * [[Iteration Plans]]
 
 **Contributing**
+* [[How to contribute]]
 * [[Contribution Guide]]
 * [[Debug NNI best practices]]
 
