@@ -10,7 +10,7 @@ Pull request: https://github.com/microsoft/nni/pull/4602
   * If the training part (evaluator) is written in PyTorch-Lightning, we can break the LightningModule into smaller parts, such as ``configure_optimizer``, ``training_step``, ``validation_step``, ``trainer_loop``. We can plug in searching recipes between these smaller parts, and reassemble them into a LightningModule.
 
 The following image is from Lightning official:
-![](https://github.com/PyTorchLightning/pytorch-lightning/raw/master/docs/source/_static/images/general/pl_quick_start_full_compressed.gif)
+![](https://github.com/PyTorchLightning/pytorch-lightning/blob/4589f2b4ee05a9a38723645d7e9892986df8cb53/docs/source/_static/images/general/pl_quick_start_full_compressed.gif)
 
 Thus, the flow of an one-shot strategy:
 
