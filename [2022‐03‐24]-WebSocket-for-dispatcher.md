@@ -33,6 +33,8 @@ The only difference between HPO and NAS is that:
   1. Tuner connects in `__main__`.
   2. Strategy connects after `Experiment.start()`.
 
+### The URL
+
 The URL has been decided to be `ws://localhost:{port}/{url-prefix}/tuner`.
 But I would rather say it's a recommended practice than a protocol.
 
