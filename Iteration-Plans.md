@@ -1,3 +1,5 @@
+This list of iteration plans might not be up-to-date.
+
 ## Mar-Apr 2020
 * [Iteration Plan](https://github.com/microsoft/nni/issues/2079)
 * [Endgame](https://github.com/microsoft/nni/issues/2132)
