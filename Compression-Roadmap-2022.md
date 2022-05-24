@@ -21,5 +21,5 @@
 - experiment
   - wrap tuner as strategy
     - search space generator
-  - support more pruner & quantizer
+  - support more pruners & quantizers
   - a good strategy (how to search in search space)
