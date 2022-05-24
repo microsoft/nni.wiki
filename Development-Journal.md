@@ -3,3 +3,4 @@
 * 2020.05.14 [NNI Modules]([20200514]-NNI-Modules)
 * 2022.03.19 [ValueChoice in Oneshot Lightning]([20220319]-ValueChoice-in-Oneshot-Lightning)
 * 2022.03.23 [NAS Roadmap 2022]([20220323]-NAS-Roadmap-2022)
+* 2022.05.24 [Compression Roadmap 2022]([20220524]-Compression-Roadmap-2022)
