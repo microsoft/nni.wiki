@@ -14,8 +14,7 @@
     1. universal wrapper
 - pruning
   - refactor sparse pattern
-    - metric calculator
-    - sparsity allocator
+    - metric calculator & sparsity allocator
   - migrate to evaluator
 - quantization
   - refactor design (key consideration: experiment, evaluator, wrapper, conv-bn-fusion)
