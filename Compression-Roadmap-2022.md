@@ -1,4 +1,4 @@
-## Design Principles
+## Design Note
 - The method of simulating the compression effect is to replace some nodes in the graph with the wrapped ones. But note that sometimes the method of wrapping only the current node is not equivalent to the actual compressed effect.
 ## Work Items
 - base
