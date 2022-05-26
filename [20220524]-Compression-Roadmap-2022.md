@@ -25,4 +25,6 @@
   - a good strategy (how to search in search space)
 - speedup
   - mask propagation stands alone as a module
-  - quantization speedup support more backend
+  - quantization speedup supports more backend
+- benchmark
+- visualization
