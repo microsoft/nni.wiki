@@ -1,8 +1,7 @@
 I tested nni on several mainstream CNN model zoos. The result seems frustrating.
 
-+--------------------------+--------------+----------------------------------+
 | package                  | model name   | skip_reason                      |
-|--------------------------+--------------+----------------------------------|
+|--------------------------|--------------|----------------------------------|
 | timm                     | beit         | cannot trace (torch._assert)     |
 | timm                     | beitv2       | cannot trace (torch._assert)     |
 | timm                     | cait         | cannot trace (torch._assert)     |
@@ -39,4 +38,3 @@ I tested nni on several mainstream CNN model zoos. The result seems frustrating.
 | torchvision.video        | r2plus1d_18  | cannot prune (empty mask)        |
 | torchvision.video        | r3d_18       | cannot prune (empty mask)        |
 | torchvision.video        | s3d          | cannot prune (empty mask)        |
-+--------------------------+--------------+----------------------------------+
